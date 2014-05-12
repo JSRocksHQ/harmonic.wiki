@@ -1,3 +1,3 @@
 Welcome to the harmonic wiki!
 
-[Templates]
+[[Templates]]

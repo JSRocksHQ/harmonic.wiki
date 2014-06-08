@@ -8,7 +8,7 @@ Run the install.sh:
 cd harmonic
 ./install.sh
 ```
-If have some trouble, you can try to install manually:  
+If you have some trouble, you can try to install manually:  
 - Create a file named "_nodeHarmony_" in your path _/usr/local/bin_ with the following code:  
 ```shell
 #!/bin/sh

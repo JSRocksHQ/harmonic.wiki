@@ -22,7 +22,7 @@ Now, if your run in your console:
 ```shell
 nodeHarmony myfile.js
 ```
-You will be running node with harmony flag.  
+You will be running node with the harmony flag.  
 Harmonic depends on this configuration.  
 
 - Install node dependencies:  

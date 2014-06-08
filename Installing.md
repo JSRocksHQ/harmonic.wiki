@@ -1,0 +1,36 @@
+Clone the harmonic repository:  
+```shell
+git clone git@github.com:es6rocks/harmonic.git
+```
+
+Run the install.sh:  
+```shell
+cd harmonic
+./install.sh
+```
+If have some trouble, you can try to install manually:  
+- Create a file named "_nodeHarmony_" in your path _/usr/local/bin_ with the following code:  
+```shell
+#!/bin/sh
+node --harmony "$@"
+```
+- Give the right permission:  
+```shell
+sudo chmod a+x nodeHarmony
+```
+Now, if your run in your console:  
+```shell
+nodeHarmony myfile.js
+```
+You will be running node with harmony flag.  
+Harmonic depends on this configuration.  
+
+- Install node dependencies:  
+```shell
+npm install
+```
+- Harmonic is not available on npm (yet), so you need to run the following code to get harmonic on your global path:  
+```shell
+npm link
+```
+

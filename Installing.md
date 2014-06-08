@@ -33,5 +33,6 @@ npm install
 ```shell
 npm link
 ```
+If everythin is ok, you can type _harmonic_ in your terminal, and you'll get the harmonic menu:  
 ![Harmonic CLI](img/harmonic-cli.png)
 

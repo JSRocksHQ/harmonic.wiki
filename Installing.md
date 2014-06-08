@@ -33,4 +33,5 @@ npm install
 ```shell
 npm link
 ```
+![Harmonic CLI](/img/harmonic-cli.png)
 

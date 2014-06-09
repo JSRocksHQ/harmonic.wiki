@@ -9,7 +9,8 @@ harmonic new_post "Hello World"
 
 After running **_new_post_**, the markdown file will be generated in _**/src/posts/**_ folder.  
 
-The markdown file have a header which defines the post metadata.  
+### Markdown header
+The markdown file have a header which defines the post meta-data.  
 Example:  
 ```markdown
 <!--
@@ -25,6 +26,7 @@ authorName: Jaydson
 -->
 ```
 
+### Markdown content
 Everything after the header is the post content.  
 Exemple:  
 ```markdown

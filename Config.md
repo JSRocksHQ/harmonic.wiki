@@ -5,4 +5,5 @@ harmonic config
 ```
 ![Config](img/config.png)
 
-Feel free to open and change your harmonic config file.  
+Feel free to open and change your harmonic config file, actually some of these configurations aren't available on the command line helper.  
+So, let's check the full config file:  

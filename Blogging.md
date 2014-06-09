@@ -38,7 +38,10 @@ This is a list:
 The code above will be parsed to something like this:  
 ```html
 <h1 id="hello-world">Hello World</h1>
-<p>This is my awesome post using <a href="https://github.com/es6rocks/harmonic">harmonic</a>.</p>
+<p>
+  This is my awesome post using 
+  <a href="https://github.com/es6rocks/harmonic">harmonic</a>.
+</p>
 <p>This is a list:  </p>
 <ul>
 <li>Item 1</li>

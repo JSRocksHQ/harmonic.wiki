@@ -23,3 +23,15 @@ categories: JavaScript, ES6
 authorName: Jaydson
 -->
 ```
+
+Everything after the header is the post content.  
+Exemple:  
+```markdown
+# Hello World  
+This is my awesome post using [harmonic](https://github.com/es6rocks/harmonic).  
+
+This is a list:  
+- Item 1
+- Item 2
+- Item 3
+```

@@ -10,13 +10,13 @@ So, let's check the full config file:
 <table>
   <tr>
     <td>
-       key
+       <strong>key</strong>
     </td>
     <td>
-       value
+       <strong>value</strong>
     </td>
     <td>
-       example
+       <strong>example</strong>
     </td>
  </tr>
  <tr>
@@ -28,7 +28,7 @@ So, let's check the full config file:
        The name of your website
     </td>
     <td>
-       My awesome blog
+       <i>My awesome blog</i>
     </td>
  </tr>
  <tr>
@@ -38,6 +38,9 @@ So, let's check the full config file:
     <td>
        The title of your webiste
     </td>
+    <td>
+       <i>My awesome title</i>
+    </td>
  </tr>
  <tr>
     <td>
@@ -45,6 +48,9 @@ So, let's check the full config file:
     </td>
     <td>
        The domain of your website - NOT IMPLEMENTED YET*
+    </td>
+    <td>
+       <i>http://es6rocks.com</i>
     </td>
  </tr>
  <tr>
@@ -54,6 +60,9 @@ So, let's check the full config file:
     <td>
        The subtitle of your website - NOT IMPLEMENTED YET*
     </td>
+    <td>
+       <i>My awesome subtitle</i>
+    </td>
  </tr>
  <tr>
     <td>
@@ -61,6 +70,9 @@ So, let's check the full config file:
     </td>
     <td>
        Your name
+    </td>
+    <td>
+       <i>John da Silva</i>
     </td>
  </tr>
  <tr>
@@ -70,6 +82,9 @@ So, let's check the full config file:
     <td>
        The keywords of the page or post - NOT IMPLEMENTED YET*
     </td>
+    <td>
+      <i>JavaScript, HTML5, CSS3</i>
+    </td>
  </tr>
  <tr>
     <td>
@@ -77,6 +92,9 @@ So, let's check the full config file:
     </td>
     <td>
        Some description of your website
+    </td>
+    <td>
+       <i>Just a description</i>
     </td>
  </tr>
  <tr>
@@ -86,6 +104,9 @@ So, let's check the full config file:
     <td>
        The template you choose to use
     </td>
+    <td>
+      <i>default</i>
+    </td>
  </tr>
  <tr>
     <td>
@@ -94,6 +115,9 @@ So, let's check the full config file:
     <td>
        The posts permalink of your website
     </td>
+    <td>
+      <i>:year/:month/:title</i>
+    </td>
   </tr>
  <tr>
     <td>
@@ -101,6 +125,9 @@ So, let's check the full config file:
     </td>
     <td>
        The pages permalink of your website
+    </td>
+    <td>
+       <i>pages/:title</i>
     </td>
   </tr>
 </table>

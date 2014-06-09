@@ -1,13 +1,14 @@
 Harmonic follow the pattern of others static site generators you may know.  
 You must write your posts in [Markdown](http://daringfireball.net/projects/markdown/) format.  
 
-New post:  
+## New post:  
 ```
 harmonic new_post "Hello World"
 ```
 ![New Post](img/new_post.png)
 
 After running **_new_post_**, the markdown file will be generated in _**/src/posts/**_ folder.  
+
 The markdown file have a header which defines the post metadata.  
 Example:  
 ```markdown

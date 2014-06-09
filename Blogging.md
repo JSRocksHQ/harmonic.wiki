@@ -25,6 +25,7 @@ categories: JavaScript, ES6
 authorName: Jaydson
 -->
 ```
+You can check all possible header values in the [header page](wiki/markdown-header).  
 
 ### Markdown content
 Everything after the header is the post content.  

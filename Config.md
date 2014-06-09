@@ -131,3 +131,5 @@ So, let's check the full config file:
     </td>
   </tr>
 </table>
+
+All this information are available in any template as _**config**_.  

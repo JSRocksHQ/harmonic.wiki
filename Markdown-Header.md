@@ -6,7 +6,7 @@ Let's check all available options harmonic have:
        layout
     </td>
     <td>
-       The layout of the file (post|page) - NOT IMPLEMENTED YET
+       The layout of the file (post|page) - NOT IMPLEMENTED YET*
     </td>
  </tr>
  <tr>
@@ -30,7 +30,7 @@ Let's check all available options harmonic have:
        comments
     </td>
     <td>
-       If the page or post have comments enabled - NOT IMPLEMENTED YET
+       If the page or post have comments enabled - NOT IMPLEMENTED YET*
     </td>
  </tr>
  <tr>
@@ -38,7 +38,7 @@ Let's check all available options harmonic have:
        published
     </td>
     <td>
-        If the page or post is available online - NOT IMPLEMENTED YET
+        If the page or post is available online - NOT IMPLEMENTED YET*
     </td>
  </tr>
  <tr>
@@ -46,7 +46,7 @@ Let's check all available options harmonic have:
        keywords
     </td>
     <td>
-       The keywords of the page or post - NOT IMPLEMENTED YET
+       The keywords of the page or post - NOT IMPLEMENTED YET*
     </td>
  </tr>
  <tr>
@@ -74,3 +74,5 @@ Let's check all available options harmonic have:
     </td>
   </tr>
 </table>
+
+NOT IMPLEMENTED YET means the default theme doesn't support those features.  

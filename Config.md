@@ -10,10 +10,25 @@ So, let's check the full config file:
 <table>
   <tr>
     <td>
+       key
+    </td>
+    <td>
+       value
+    </td>
+    <td>
+       example
+    </td>
+ </tr>
+ <tr>
+  <tr>
+    <td>
        name
     </td>
     <td>
        The name of your website
+    </td>
+    <td>
+       My awesome blog
     </td>
  </tr>
  <tr>

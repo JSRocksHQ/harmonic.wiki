@@ -1,3 +1,7 @@
 Welcome to the harmonic wiki!
 
-[[Templates]]
+[[Installing]]  
+[[Config]]  
+[[Blogging]]  
+[[Markdown Header]]  
+[[Templates]]  

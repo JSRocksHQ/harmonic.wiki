@@ -76,3 +76,5 @@ Let's check all available options harmonic have:
 </table>
 
 NOT IMPLEMENTED YET means the default theme doesn't support those features.  
+
+[<<< Blogging](blogging) | [Templates >>> ](templates)

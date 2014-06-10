@@ -133,3 +133,5 @@ So, let's check the full config file:
 </table>
 
 All this information are available in any template as _**config**_.  
+
+[<<< Installing](installing) | [Blogging >>> ](blogging)

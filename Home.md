@@ -1,5 +1,3 @@
-Welcome to the harmonic wiki!
-
 [[Installing]]  
 [[Config]]  
 [[Blogging]]  

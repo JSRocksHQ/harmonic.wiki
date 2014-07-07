@@ -7,10 +7,10 @@ Clone the harmonic repository:
 git clone git@github.com:es6rocks/harmonic.git
 ```
 
-Run the install.sh:  
+Install:  
 ```shell
 cd harmonic
-./install.sh
+npm install
 ```
 If you have some trouble, you can try to install manually:  
 - Create a file named "_nodeHarmony_" in your path _/usr/local/bin_ with the following code:  

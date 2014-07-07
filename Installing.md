@@ -12,7 +12,7 @@ Install:
 cd harmonic
 npm install
 ```
-**If you have some trouble, you can try to install manually:**  
+# installing manually
 - Create a file named "_nodeHarmony_" in your path _/usr/local/bin_ with the following code:  
 ```shell
 #!/bin/sh

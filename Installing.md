@@ -1,3 +1,6 @@
+Harmonic uses some ES6 features. You'll need to install the latest node version.  
+[https://github.com/creationix/nvm](NVM) or [https://github.com/visionmedia/n](n) is a good approach to have multiple node versions and do not break any existent node software that you already have installed.  
+
 Clone the harmonic repository:  
 ```shell
 git clone git@github.com:es6rocks/harmonic.git

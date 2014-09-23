@@ -3,10 +3,6 @@ Harmonic uses some ES6 features. You'll need to install the latest node version.
 [NVM](https://github.com/creationix/nvm) or [n](https://github.com/visionmedia/n) is a good approach to have multiple node versions and do not break any existent node software that you already have installed.  
 
 # Simple installation
-**Attention:**  
-Harmonic uses some ES6 features. You'll need to instal node 0.11.* version.  
-[NVM](https://github.com/creationix/nvm) or [n](https://github.com/visionmedia/n) is a good approach to have multiple node versions and do not break any existent node software that you already have installed.  
-
 Harmonic is avaiable on npm:  
 
 ```shell

@@ -1,4 +1,4 @@
-The markdwon header is the metadata for your post or page.  
+The markdown header is the metadata for your post or page.  
 Let's check all available options harmonic have:  
 <table>
   <tr>

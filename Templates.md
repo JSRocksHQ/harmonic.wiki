@@ -10,7 +10,7 @@ Inside this folder you can add all static files you want. Every file and folder 
 
 ### Config
 You can extend the config object in your template.  
-Just create a `config.json` file in the root directory of your template.  
+Just create a `harmonic.json` file in the root directory of your template.  
 This data will be merged with the existing config object.
 
 

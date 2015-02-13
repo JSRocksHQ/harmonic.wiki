@@ -13,7 +13,7 @@ npm install harmonic -g
 
 # Bleeding edge installation
 
-You can install Harmonic directly from the GitHub directory:
+You can install Harmonic directly from the GitHub repository:
 
 ```shell
 git clone https://github.com/es6rocks/harmonic.git

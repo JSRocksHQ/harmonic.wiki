@@ -11,7 +11,7 @@ mkdir harmonic-theme-awesome
 cd harmonic-theme-awesome
 npm init
 ```
-Configure your npm modules as you want.
+Configure your npm module as you want.
 At the end, you'll have a `package.json`.
 
 ### Building your theme

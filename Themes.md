@@ -80,6 +80,28 @@ Here's a sample theme structure (actually the harmonic-theme-default uses this s
 │       └── main.js
 └── tag_archives.html
 ```
-
+## Using your theme
+If you're developing a new theme, is common to test this theme locally.  
+To test your theme locally, you can just install it like any other npm module, but pointing to your path:
+```bash
+npm install ../harmonic-theme-awesome
+```
+Note: To install the theme you must init a new Harmonic project before, or use a existing one:
+```bash
+harmonic init "my_blog"
+cd my_blog
+npm install ../harmonic-theme-awesome
+```
+## Publish
+As Harmonic themes are just npm modules, you can just publish it like any other module.  
+Assuming you already have npm configure(registered user, etc):
+```bash
+npm publish ./
+```
+Now, everybody can use your theme!
+```bash
+harmonic init "my_blog"cd my_blog
+npm install harmonic-theme-awesome
+```  
 
 

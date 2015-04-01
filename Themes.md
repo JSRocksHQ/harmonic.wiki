@@ -20,6 +20,7 @@ Harmonic themes must to implement 3 template files:
 - post.html (post page for a blog)
 - page.html (for an page)  
 Also, you can create your own structure, like a `partials` dir with your html partials.  
+
 index example:
 ```html
 <!doctype html>

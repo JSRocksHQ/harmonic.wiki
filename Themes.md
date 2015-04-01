@@ -18,8 +18,8 @@ At the end, you'll have a `package.json`.
 Harmonic themes must to implement 3 template files:
 - index.html (theme main page)
 - post.html (post page for a blog)
-- page.html (for an page)
-Also, you can create your own structure, like a `partials` dir with your html partials.
+- page.html (for an page)  
+Also, you can create your own structure, like a `partials` dir with your html partials.  
 index example:
 ```html
 <!doctype html>
@@ -44,9 +44,9 @@ index example:
 </body>
 </html>
 ```
-___Static files___ must to be placed in a folder called `resources`.
-Everything inside this folder will be copied.
-You can also provide a `config.json` file that will be merged with the current Harmonic config.
+___Static files___ must to be placed in a folder called `resources`.  
+Everything inside this folder will be copied.  
+You can also provide a `config.json` file that will be merged with the current Harmonic config.  
 Example:
 ```json
 {

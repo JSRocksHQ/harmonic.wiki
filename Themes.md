@@ -1,5 +1,5 @@
-Harmonic themes are based on the awesome [Nunjucks](https://mozilla.github.io/nunjucks/).
-Basically, if you want to create an Harmonic theme, you can use all Nunjucks features.
+Harmonic themes are based on the awesome [Nunjucks](https://mozilla.github.io/nunjucks/).  
+Basically, if you want to create an Harmonic theme, you can use all Nunjucks features.  
 Harmonic themes are [npm modules](https://www.npmjs.com/), meaning you can easily share and use community themes.
 
 ## How to create an Harmonic themes

@@ -1,0 +1,84 @@
+Harmonic themes are based on the awesome [https://mozilla.github.io/nunjucks/](Nunjucks).
+Basically, if you want to create an Harmonic theme, you can use all Nunjucks features.
+Harmonic themes are [npm modules](https://www.npmjs.com/), meaning you can easily share and use community themes.
+
+## How to create an Harmonic themes
+
+### npm module
+First, you'll need to start a `npm` module:
+```bash
+mkdir harmonic-theme-awesome
+cd harmonic-theme-awesome
+npm init
+```
+Configure your npm modules as you want.
+At the end, you'll have a `package.json`.
+
+### Building your theme
+Harmonic themes must to implement 3 template files:
+- index.html (theme main page)
+- post.html (post page for a blog)
+- page.html (for an page)
+Also, you can create your own structure, like a `partials` dir with your html partials.
+index example:
+```html
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ config.title }}</title>
+</head>
+<body>
+
+    {% include "partials/navigation.html" %}
+    <header>
+        <section>
+            <h1>
+                {{ config.title }}
+            </h1>
+        </section>
+    </header>
+
+{% include "partials/footer.html" %}
+
+</body>
+</html>
+```
+___Static files___ must to be placed in a folder called `resources`.
+Everything inside this folder will be copied.
+You can also provide a `config.json` file that will be merged with the current Harmonic config.
+Example:
+```json
+{
+    "mycustomdata" : "wow",
+    "foo" : "bar",
+    "baz" : ["a","b"]
+}
+```
+
+Here's a sample theme structure (actually the harmonic-theme-default uses this structure):
+```
+.
+├── config.json
+├── index.html
+├── package.json
+├── page.html
+├── partials
+│   ├── footer.html
+│   ├── header.html
+│   └── navigation.html
+├── post.html
+├── README.md
+├── resources
+│   ├── css
+│   │   └── main.css
+│   ├── images
+│   │   ├── flag-en.jpg
+│   │   └── flag-pt-br.jpg
+│   └── js
+│       └── main.js
+└── tag_archives.html
+```
+
+
+

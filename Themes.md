@@ -100,7 +100,8 @@ npm publish ./
 ```
 Now, everybody can use your theme!
 ```bash
-harmonic init "my_blog"cd my_blog
+harmonic init "my_blog"
+cd my_blog
 npm install harmonic-theme-awesome
 ```  
 

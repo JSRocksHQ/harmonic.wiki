@@ -21,7 +21,7 @@ In the end, you'll have a `package.json`.
 
 ### Building your theme
 
-Harmonic themes must to implement 3 template files:
+Harmonic themes must implement 3 template files:
 
 - index.html (theme main page)
 - post.html (post page for a blog)
@@ -59,15 +59,17 @@ ___Static files___ must to be placed in a folder called `resources`.
 Everything inside this folder will be copied.  
 You can also provide a `config.json` file that will be merged with the current Harmonic config.  
 Example:
+
 ```json
 {
-    "mycustomdata" : "wow",
-    "foo" : "bar",
-    "baz" : ["a","b"]
+    "mycustomdata": "wow",
+    "foo": "bar",
+    "baz": ["a", "b"]
 }
 ```
 
 Here's a sample theme structure (actually, the harmonic-theme-default uses this structure):
+
 ```
 .
 ├── config.json
@@ -93,20 +95,19 @@ Here's a sample theme structure (actually, the harmonic-theme-default uses this 
 
 ## Using your theme
 
-If you're developing a new theme, it is common to test this theme locally.  
+If you're developing a new theme, you will want to test it locally.  
 To test your theme locally, you can just install it like any other npm package, but pointing to its path:
 
 ```bash
 npm install ../harmonic-theme-awesome
 ```
 
-Note: To install the theme you must init a new Harmonic project before, or use a existing one:
+Note: To install the theme you must init a new Harmonic project before, or use an existing one:
 
 ```bash
 harmonic init "my_blog"
 cd my_blog
 npm install ../harmonic-theme-awesome
-
 ```
 
 ## Publish
@@ -124,4 +125,4 @@ Now, everybody can use your theme!
 harmonic init "my_blog"
 cd my_blog
 npm install harmonic-theme-awesome
-```  
+```

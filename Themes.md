@@ -95,7 +95,7 @@ Here's a sample theme structure (actually, the harmonic-theme-default uses this 
 
 ## Using your theme
 
-If you're developing a new theme, you will want to test it locally.  
+If you're developing a new theme, you will most likely want to test it locally before publishing it.  
 To test your theme locally, you can just install it like any other npm package, but pointing to its path:
 
 ```bash

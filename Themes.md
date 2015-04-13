@@ -1,29 +1,36 @@
 _**Introduced in Harmonic@0.1.0**_
 
 Harmonic themes are based on the awesome [Nunjucks](https://mozilla.github.io/nunjucks/).  
-Basically, if you want to create an Harmonic theme, you can use all Nunjucks features.  
-Harmonic themes are [npm modules](https://www.npmjs.com/), meaning you can easily share and use community themes.
+Basically, if you want to create a Harmonic theme, you can use all the Nunjucks features.  
+Harmonic themes are [npm packages](https://www.npmjs.com/), meaning you can easily share and use community themes.
 
-## How to create an Harmonic themes
+## How to create a Harmonic theme
 
-### npm module
-First, you'll need to start a `npm` module:
+### npm package
+
+First, you'll need to create a `npm` package:
+
 ```bash
 mkdir harmonic-theme-awesome
 cd harmonic-theme-awesome
 npm init
 ```
-Configure your npm module as you want.
-At the end, you'll have a `package.json`.
+
+Configure your npm package the way you want.  
+In the end, you'll have a `package.json`.
 
 ### Building your theme
+
 Harmonic themes must to implement 3 template files:
+
 - index.html (theme main page)
 - post.html (post page for a blog)
-- page.html (for an page)  
-Also, you can create your own structure, like a `partials` dir with your html partials.  
+- page.html (for an page)
+
+Also, you can create your own structure, like a `partials` directory with your html partials.  
 
 index example:
+
 ```html
 <!doctype html>
 <html lang="en">
@@ -47,6 +54,7 @@ index example:
 </body>
 </html>
 ```
+
 ___Static files___ must to be placed in a folder called `resources`.  
 Everything inside this folder will be copied.  
 You can also provide a `config.json` file that will be merged with the current Harmonic config.  
@@ -59,7 +67,7 @@ Example:
 }
 ```
 
-Here's a sample theme structure (actually the harmonic-theme-default uses this structure):
+Here's a sample theme structure (actually, the harmonic-theme-default uses this structure):
 ```
 .
 ├── config.json
@@ -82,29 +90,38 @@ Here's a sample theme structure (actually the harmonic-theme-default uses this s
 │       └── main.js
 └── tag_archives.html
 ```
+
 ## Using your theme
-If you're developing a new theme, is common to test this theme locally.  
-To test your theme locally, you can just install it like any other npm module, but pointing to your path:
+
+If you're developing a new theme, it is common to test this theme locally.  
+To test your theme locally, you can just install it like any other npm package, but pointing to its path:
+
 ```bash
 npm install ../harmonic-theme-awesome
 ```
+
 Note: To install the theme you must init a new Harmonic project before, or use a existing one:
+
 ```bash
 harmonic init "my_blog"
 cd my_blog
 npm install ../harmonic-theme-awesome
+
 ```
+
 ## Publish
-As Harmonic themes are just npm modules, you can just publish it like any other module.  
-Assuming you already have npm configure(registered user, etc):
+
+As Harmonic themes are just npm packages, you can publish it like any other package.  
+Assuming you already have npm configured (registered user, etc.):
+
 ```bash
 npm publish ./
 ```
+
 Now, everybody can use your theme!
+
 ```bash
 harmonic init "my_blog"
 cd my_blog
 npm install harmonic-theme-awesome
 ```  
-
-

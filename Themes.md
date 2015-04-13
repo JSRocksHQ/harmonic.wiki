@@ -110,6 +110,23 @@ cd my_blog
 npm install ../harmonic-theme-awesome
 ```
 
+## Faster development
+
+To avoid having to `npm install` your theme every time you make changes, you may instead [`npm link`](https://docs.npmjs.com/cli/link) your theme to a Harmonic project:
+
+```bash
+# suppose you have a Harmonic theme named `harmonic-theme-awesome` in this dir:
+cd harmonic-theme-awesome
+npm link
+# and a Harmonic project here:
+cd ../my_blog
+npm link harmonic-theme-awesome
+```
+
+Now, your theme is symlinked to that Harmonic project, meaning any change you make to the theme will be automatically reflected inside the Harmonic project's theme dependency (`node_modules/harmonic-theme-awesome`). Note that you still need to run `harmonic build` or `harmonic run` to generate a new site build using the newly modified theme to see it in action.
+
+The next step in the theme development workflow would be to setup a watch task to run `harmonic build` and auto-reload the browser (e.g. using [BrowserSync](http://www.browsersync.io/)), but that is outside of the scope of this wiki page. `;)`
+
 ## Publish
 
 As Harmonic themes are just npm packages, you can publish it like any other package.  

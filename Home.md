@@ -2,4 +2,4 @@
 [[Config]]  
 [[Blogging]]  
 [[Markdown Header]]  
-[[Templates]]  
+[[Themes]]  

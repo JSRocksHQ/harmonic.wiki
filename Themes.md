@@ -102,7 +102,7 @@ To test your theme locally, you can just install it like any other npm package, 
 npm install ../harmonic-theme-awesome
 ```
 
-Note: To install the theme you must init a new Harmonic project before, or use an existing one:
+Note: To install the theme you must first init a new Harmonic project, or use an existing one:
 
 ```bash
 harmonic init "my_blog"

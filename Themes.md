@@ -55,7 +55,7 @@ index example:
 </html>
 ```
 
-___Static files___ must to be placed in a folder called `resources`.  
+___Static files___ must be placed in a folder called `resources`.  
 Everything inside this folder will be copied.  
 You can also provide a `config.json` file that will be merged with the current Harmonic config.  
 Example:

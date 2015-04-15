@@ -131,6 +131,8 @@ The next step in the theme development workflow would be to setup a watch task t
 
 ## Publish
 
+If you'd like, add the `"harmonictheme"` [keyword](https://docs.npmjs.com/files/package.json#keywords) to your `package.json`, so that users may easily [find your theme](https://www.npmjs.com/search?q=harmonictheme).
+
 As Harmonic themes are just npm packages, you can publish it like any other package.  
 Assuming you already have npm configured (registered user, etc.):
 
